@@ -26,7 +26,7 @@
 
 ## Overview
 
-**TORSMIC** is a bioinformatics pipeline for identifying somatic mutations in canine tumor samples using RNA-seq data. The pipeline combines variant calling, annotation, and machine learning-based classification to enable somatic mutation discovery **without matched normal samples**.
+**TOSMIC** is a bioinformatics pipeline for identifying somatic mutations in canine tumor samples using RNA-seq data. The pipeline combines variant calling, annotation, and machine learning-based classification to enable somatic mutation discovery **without matched normal samples**.
 
 ### Key Features
 
@@ -117,19 +117,19 @@ joblib>=1.0
 
 ```bash
 # Clone the repository
-git clone https://github.com/kunlin0814/TORSMIC.git
-cd TORSMIC
+git clone https://github.com/kunlin0814/TOSMIC.git
+cd TOSMIC
 
 # Create environment from file
 conda env create -f environment.yml
-conda activate torsmic
+conda activate TOSMIC
 ```
 
 ### Option 2: pip
 
 ```bash
-git clone https://github.com/kunlin0814/TORSMIC.git
-cd TORSMIC
+git clone https://github.com/kunlin0814/TOSMIC.git
+cd TOSMIC
 
 pip install -r requirements.txt
 ```
@@ -144,7 +144,7 @@ For each sample, configure and run `CMT-002_somatic_mutation_pipeline.sh`:
 
 ```bash
 # Required configuration variables
-package_location=''     # Path to TORSMIC package
+package_location=''     # Path to TOSMIC package
 bsample=''              # Sample name
 base_folder=''          # Parent directory for results
 bam_file_folder=''      # Path to STAR-aligned BAM files
@@ -172,7 +172,7 @@ Concatenate all `*final_sample_somatic_sum.txt` files from Step 1 into a single 
 Configure and run `pipeline_ml_mutation_filtering.sh`:
 
 ```bash
-package_location=''          # Path to TORSMIC package
+package_location=''          # Path to TOSMIC package
 new_add_data=''              # Merged results from Step 2
 pipeline_out_file_name=''    # Output: pipeline-filtered results
 ml_out_file_name=''          # Output: ML-classified results
@@ -234,7 +234,7 @@ The pipeline requires supplementary files not included in this repository due to
 ## Repository Structure
 
 ```
-TORSMIC/
+TOSMIC/
 ├── CMT-002_somatic_mutation_pipeline.sh    # Main variant calling pipeline
 ├── pipeline_ml_mutation_filtering.sh       # ML classification pipeline
 ├── requirements.txt                        # Python dependencies
