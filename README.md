@@ -1,4 +1,4 @@
-# TORSMIC
+# TOSMIC
 
 **T**umor-**O**nly **R**NA-seq **S**omatic **M**utation **I**dentification in **C**anine
 
